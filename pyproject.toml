@@ -1,0 +1,11 @@
+[project]
+name = "agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",            # web framework for the /v1/chat/completions endpoint
+    "uvicorn[standard]",  # ASGI server that runs the FastAPI app
+    "openai-agents",      # OpenAI Agents SDK — agentic loop, tool calling, MCP client
+    "mcp",                # MCP SDK — used by search_server.py to expose tools
+    "ddgs",               # DuckDuckGo search library used by the web_search tool
+]
